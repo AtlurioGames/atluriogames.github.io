@@ -6,6 +6,7 @@ Static site of Atlurio Games (GitHub Pages, no build step).
 - `/privacy/`, `/ru/privacy/` — Privacy Policy (EN, RU)
 - `/terms/`, `/ru/terms/` — Terms of Use (EN, RU): player names and fair play in the Arena, in-game items, ads; the URL is in Play Console (trader status declaration)
 - `/delete-account/`, `/ru/delete-account/` — account and data deletion (EN, RU)
+- `/licenses/`, `/ru/licenses/` — third-party licences (EN, RU): fonts (SIL OFL 1.1), code (MIT, Unicode V3, Apache 2.0, DOTween), Natural Earth, the LDNOOBW word list behind the Arena name filter (CC BY 4.0) and VCSL sounds (CC0); the game opens the EN page from Settings → Help → Licences. When a font, library or data set is added to or removed from the game, update both pages
 - `/app-ads.txt` — authorized sellers for Google AdMob, Unity Ads and ironSource Exchange (ads via Unity LevelPlay); the ironSource reseller list changes from time to time, see the link in the file
 
 The Privacy Policy describes what the game Atlurio: World Geography Quiz actually does:
